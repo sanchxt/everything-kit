@@ -12,17 +12,27 @@ Slugs matter: `src/registry/audiences.ts` features slugs that appear on pack pag
 - Utilities and files: `qr-code-generator` · `scientific-calculator` · `random-number-generator` · `pin-generator` · `random-string-generator` · `zip-creator` · `zip-extractor` · `file-checksum` · `file-inspector`
 - Calculators (20) and social sizes (12)
 
+## Added in round two (done)
+
+- Design: `gradient-generator` · `palette-generator` · `tints-and-shades` · `contrast-checker` · `box-shadow-generator` · `border-radius-generator` · `px-to-rem`
+- Business: `invoice-generator` · `quote-generator` · `receipt-generator` · `payslip-generator` (shared PDF document system, Geist embedded for ₹ € £ ¥)
+- Student: `citation-generator` · `cover-page-maker` · `exam-countdown` · `pomodoro-timer`
+- Data: `csv-studio` · `json-studio` · `json-to-yaml` · `yaml-to-json` · `sql-formatter` · `xml-formatter`
+- Audio and video (mediabunny + WebCodecs): `trim-video` · `crop-video` · `compress-video` · `mute-video` · `video-to-gif` · `video-frame-extractor` · `extract-audio-from-video` · `audio-trimmer` · `audio-converter`
+- qpdf runs in a Web Worker; mobile header has a menu with every pack and category
+
 ## Next
 
-- [ ] Design: `gradient-generator` · `palette-generator` · `box-shadow-generator` · `contrast-checker`
-- [ ] Business: `invoice-generator` · `receipt-generator` · `quote-generator`
-- [ ] Media: `audio-trimmer` · `extract-audio-from-video` · `video-frame-extractor` · `video-to-gif` · `trim-video` · `crop-video` (WebCodecs or ffmpeg.wasm)
-- [ ] Data: `csv-studio` · `json-studio`
-- [ ] Student: `citation-generator` · `exam-countdown` · `pomodoro-timer` · `cover-page-maker`
-- [ ] Run qpdf in a Web Worker so large PDFs do not freeze the page
 - [ ] Optional precache of all tool chunks for full offline use (today a tool works offline after it has been opened once)
+- [ ] PDF: sign, edit text, fill forms, PDF to text, Word/Excel to PDF
+- [ ] Images: background remover (on-device model), meme maker, image to text (OCR), SVG tools
+- [ ] Developer: more formatters (HTML, CSS, JS), minifiers, cron parser, JSON schema validator
+- [ ] Media: video converter, video speed, merge videos, voice recorder, audio volume and speed
+- [ ] Career: resume builder, cover letter, salary hike calculator
+- [ ] Non-Latin fonts for document PDFs (Devanagari and others print as "?")
 
 ## Site
 
-- [ ] GitHub repo; then set `repoUrl` and `xHandle` in `src/site.config.ts`
-- [ ] Deploy (Vercel, Cloudflare Pages, Netlify or GitHub Pages) with `VITE_SITE_URL` set. Set `VITE_AUDIENCE=students` to make a pack the home page of a separate deploy
+- [x] GitHub repo, `repoUrl` and `xHandle`
+- [x] Deployed to everythingkit.eravue.com
+- [ ] Set `VITE_AUDIENCE=students` to make a pack the home page of a separate deploy, if wanted

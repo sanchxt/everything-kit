@@ -1,0 +1,81 @@
+.stu-people { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.stu-people legend { padding: 0; margin-bottom: 6px; font: 11.5px var(--mono); letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); }
+.stu-person { display: grid; grid-template-columns: 132px repeat(3, minmax(0, 1fr)) 36px; gap: 6px; align-items: center; }
+.stu-person.org { grid-template-columns: 132px minmax(0, 1fr) 36px; }
+.stu-x { width: 36px; height: 36px; border: 1px solid transparent; background: none; border-radius: var(--r-sm); color: var(--ink-2); cursor: pointer; font-size: 18px; }
+.stu-x:hover { border-color: var(--line); color: var(--ink); background: var(--wash); }
+
+.stu-cite-side { align-content: start; position: sticky; top: 80px; }
+.stu-cite-out { margin: 0; padding: 16px 18px 16px 2.4em; text-indent: -1.6em; border: 1px solid var(--ink-3); border-radius: var(--radius); background: var(--wash); font-size: 16px; line-height: 1.65; overflow-wrap: anywhere; min-height: 96px; }
+
+.stu-bib-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; padding-top: 8px; border-top: 1px solid var(--line); }
+.stu-bib-head h2 { font-size: 18px; letter-spacing: -0.02em; }
+.stu-bib { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.stu-bib li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: start; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.stu-bib li:last-child { border-bottom: 0; }
+.stu-bib li.on { background: var(--tint); }
+.stu-bib p { padding-left: 2em; text-indent: -2em; line-height: 1.6; overflow-wrap: anywhere; }
+.stu-bib-ops { display: flex; gap: 12px; padding-top: 3px; }
+
+.stu-cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.stu-cover-preview { position: sticky; top: 80px; display: grid; gap: 10px; }
+.stu-cover-page { display: grid; place-items: center; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash-2); min-height: 360px; }
+.stu-cover-page img { display: block; width: 100%; max-width: 460px; height: auto; border: 1px solid var(--line); }
+.stu-group { display: grid; gap: 12px; margin: 0; padding: 14px 16px 16px; border: 1px solid var(--line); border-radius: var(--radius); min-width: 0; }
+.stu-group legend { padding: 0 6px; font: 11.5px var(--mono); letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); }
+.stu-logo { display: flex; align-items: center; gap: 12px; }
+.stu-logo img { width: 56px; height: 56px; object-fit: contain; border: 1px solid var(--line); border-radius: var(--r-sm); }
+
+.stu-exam-form { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr); gap: 12px; align-items: end; }
+.stu-next { display: grid; gap: 14px; padding: 22px 24px; border: 1.5px solid var(--ink); border-radius: var(--radius); }
+.stu-next h2 { font-size: clamp(22px, 3.4vw, 30px); letter-spacing: -0.03em; line-height: 1.15; overflow-wrap: anywhere; }
+.stu-clock { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.stu-clock div { display: grid; }
+.stu-clock b { font: 600 clamp(34px, 7vw, 60px)/1 var(--mono); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.stu-clock span { font: 11px var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-2); margin-top: 6px; }
+.stu-exams { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.stu-exam { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 16px; align-items: center; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius); }
+.stu-exam.soon { border-color: var(--ink); }
+.stu-exam.done { color: var(--ink-2); background: var(--wash); }
+.stu-exam h3 { font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.stu-exam .meta { font-size: 13px; color: var(--ink-2); }
+.stu-exam .left { font: 600 18px var(--mono); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stu-exam .ops { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 14px; }
+.stu-bar { grid-column: 1 / -1; position: relative; height: 6px; border-radius: 999px; background: var(--wash-2); overflow: hidden; }
+.stu-bar i { position: absolute; inset: 0 auto 0 0; background: var(--ink); border-radius: 999px; }
+.stu-exam.soon .stu-bar i { background: var(--accent); }
+.stu-days { display: flex; flex-wrap: wrap; gap: 3px; }
+.stu-days i { width: 10px; height: 10px; border-radius: 2px; border: 1px solid var(--ink-3); }
+.stu-days i.on { background: var(--ink); border-color: var(--ink); }
+
+.stu-pomo { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(240px, 1fr); gap: 24px; align-items: start; }
+.stu-dial { display: grid; justify-items: center; gap: 18px; padding: 28px 20px; border: 1.5px solid var(--ink); border-radius: var(--radius); text-align: center; }
+.stu-dial.break { border-style: dashed; }
+.stu-time { font: 600 clamp(64px, 16vw, 132px)/1 var(--mono); letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+.stu-task { font-size: 15px; color: var(--ink-2); min-height: 1.5em; overflow-wrap: anywhere; }
+.stu-ring { width: 100%; height: 6px; border-radius: 999px; background: var(--wash-2); overflow: hidden; }
+.stu-ring i { display: block; height: 100%; background: var(--ink); }
+.stu-dial.focus .stu-ring i { background: var(--accent); }
+.stu-dots { display: flex; gap: 8px; justify-content: center; }
+.stu-dots i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--ink-3); }
+.stu-dots i.done { background: var(--ink); border-color: var(--ink); }
+.stu-dots i.now { border-color: var(--accent); background: var(--tint); }
+.stu-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: end; }
+.stu-big-btn { min-width: 140px; height: 48px; font-size: 16px; }
+
+@media (max-width: 900px) {
+  .stu-cover, .stu-pomo { grid-template-columns: 1fr; }
+  .stu-cover-preview, .stu-cite-side { position: static; }
+  .stu-exam-form { grid-template-columns: 1fr 1fr; }
+  .stu-exam-form > :first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .stu-person, .stu-person.org { grid-template-columns: minmax(0, 1fr) 36px; }
+  .stu-person .input { grid-column: 1 / -1; }
+  .stu-person .stu-x { grid-column: 2; grid-row: 1; }
+  .stu-bib li { grid-template-columns: minmax(0, 1fr); }
+  .stu-three { grid-template-columns: minmax(0, 1fr); }
+  .stu-dial { padding: 22px 12px; }
+  .stu-dial .seg button { padding: 0 9px; font-size: 13px; }
+  .stu-exam-form { grid-template-columns: 1fr; }
+}

@@ -83,7 +83,8 @@ export default function DropAny() {
         <span>PDF</span>
         <span>JPG</span>
         <span>PNG</span>
-        <span>WebP</span>
+        <span>MP4</span>
+        <span>MP3</span>
         <span>ZIP</span>
         <span>CSV</span>
         <span>JSON</span>

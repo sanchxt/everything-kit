@@ -119,9 +119,9 @@ export const textTransforms: TextTransform[] = [
   t('trim-whitespace', 'Trim Whitespace', 'Strip spaces at line ends and collapse repeated spaces.', 'text', ['developers'], (s) => lines(s).map((l) => l.trim().replace(/[ \t]{2,}/g, ' ')).join('\n'), { keywords: ['extra spaces'] }),
   t('number-lines', 'Add Line Numbers', 'Put a number in front of every line.', 'text', [], (s) => lines(s).map((l, i) => `${i + 1}. ${l}`).join('\n')),
 
-  t('extract-urls', 'Extract URLs', 'Pull every link out of a block of text.', 'text', ['developers'], (s) => (s.match(/https?:\/\/[^\s<>"')\]]+/g) ?? []).join('\n'), { keywords: ['find links'] }),
+  t('extract-urls', 'Extract URLs', 'Pull every link out of a block of text.', 'text', ['developers'], (s) => (s.match(/https?:\/\/[^\s<>"')\]]+/g) ?? []).map((u) => u.replace(/[.,;:!?]+$/, '')).join('\n'), { keywords: ['find links'] }),
   t('extract-emails', 'Extract Email Addresses', 'Pull every email address out of a block of text.', 'text', ['business'], (s) => [...new Set(s.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) ?? [])].join('\n')),
-  t('extract-numbers', 'Extract Numbers', 'Pull every number out of a block of text.', 'text', [], (s) => (s.match(/-?\d+(?:\.\d+)?/g) ?? []).join('\n')),
+  t('extract-numbers', 'Extract Numbers', 'Pull every number out of a block of text.', 'text', [], (s) => (s.match(/-?\d{1,3}(?:,\d{3})+(?:\.\d+)?|-?\d+(?:\.\d+)?/g) ?? []).join('\n')),
   t('reverse-text', 'Reverse Text', 'Write text backwards.', 'text', [], (s) => lines(s).map((l) => Array.from(l).reverse().join('')).join('\n'), { keywords: ['backwards', 'mirror text'] }),
 
   t('bold-text', 'Bold Text Generator', 'Bold text you can paste into posts, bios and captions.', 'social', ['creators'], mapAlphabet(0x1d5d4, 0x1d5ee, 0x1d7ec), { keywords: ['bold font', 'instagram', 'linkedin', 'twitter'] }),

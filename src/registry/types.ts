@@ -1,8 +1,10 @@
 export type CategoryId =
   | 'pdf'
   | 'image'
+  | 'media'
   | 'text'
   | 'developer'
+  | 'data'
   | 'design'
   | 'calculators'
   | 'converters'

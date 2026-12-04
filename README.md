@@ -1,6 +1,8 @@
 # Everything Kit
 
-Free tools that run in your browser. PDFs, images, text, code, calculators and everyday utilities.
+Free tools that run in your browser. PDFs, images, audio and video, text, code, data, design, documents, calculators and everyday utilities.
+
+Live at https://everythingkit.eravue.com
 
 - No uploads. Files are read and processed on your device.
 - No accounts, no tracking.
@@ -35,7 +37,7 @@ Opens on http://localhost:5183.
 pnpm build
 ```
 
-Type-checks, builds to `dist/`, and writes a static HTML file per tool, category and pack with its own title and description. Set `VITE_SITE_URL=https://your.domain` to add canonical URLs and `sitemap.xml`.
+Type-checks, builds to `dist/`, and writes a static HTML file per tool, category and pack with its own title and description. Set `VITE_SITE_URL=https://your.domain` to add canonical URLs and `sitemap.xml`. `dist/` is a static site that runs on any static host.
 
 ## Adding a tool
 
