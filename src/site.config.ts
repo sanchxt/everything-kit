@@ -7,7 +7,7 @@ export const site = {
   description:
     'Free, open-source tools for PDFs, images, text, code and everyday maths. No sign-up, no uploads: your files never leave your device.',
   url: (import.meta.env.VITE_SITE_URL as string | undefined) ?? '',
-  repoUrl: '',
-  xHandle: '',
+  repoUrl: 'https://github.com/sanchxt/everything-kit',
+  xHandle: 'sanchitcodes',
   defaultAudience: ((import.meta.env.VITE_AUDIENCE as string | undefined) ?? 'everyone') as AudienceId,
 };
