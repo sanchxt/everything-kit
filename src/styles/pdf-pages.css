@@ -1,0 +1,30 @@
+.pdfp-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.pdfp-file { display: grid; gap: 2px; min-width: 0; }
+.pdfp-file b { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pdfp-link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.pdfp-page { container-type: size; }
+.pdfp-page img { transition: rotate 0.15s; }
+.thumb .page.pdfp-page img.q { max-width: 100cqh; max-height: 100cqw; }
+.pdfp-wait { font-size: 12px; color: var(--ink-3); }
+.thumb.pdfp-static { cursor: default; }
+.thumb.pdfp-grab { cursor: grab; }
+.thumb.pdfp-grab:active { cursor: grabbing; }
+.thumb.pdfp-target { border-color: var(--accent); border-style: dashed; }
+.thumb.pdfp-dragging { opacity: 0.4; }
+.thumb.pdfp-cut { border-color: var(--accent); }
+.thumb.pdfp-cut .page { opacity: 0.3; }
+.thumb.pdfp-cut .label b { color: var(--accent); }
+.thumb .label b { font-weight: 400; }
+.pdfp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.pdfp-outs { max-height: 420px; overflow: auto; }
+.pdfp-outs li { grid-template-columns: auto minmax(0, 1fr) auto auto; }
+.pdfp-preview img { max-height: 560px; border: 1px solid var(--line); background: var(--paper); }
+.pdfp-grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto 1fr auto; gap: 4px; width: 108px; aspect-ratio: 3 / 4; padding: 6px; border: 1px solid var(--ink-3); border-radius: 6px; background: var(--paper); }
+.pdfp-grid button { height: 26px; display: grid; place-items: center; border: 1px solid transparent; border-radius: 4px; background: none; cursor: pointer; }
+.pdfp-grid button i { width: 14px; height: 3px; border-radius: 2px; background: var(--ink-3); }
+.pdfp-grid button:hover { border-color: var(--line); }
+.pdfp-grid button:hover i { background: var(--ink); }
+.pdfp-grid button.low { grid-row: 3; }
+.pdfp-grid button.on { background: var(--tint); border-color: var(--accent); }
+.pdfp-grid button.on i { background: var(--accent); }
+.pdfp-list { list-style: none; margin: 0; padding: 0; }

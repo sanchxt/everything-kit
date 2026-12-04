@@ -1,0 +1,36 @@
+{
+  "name": "everything-kit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --ssr scripts/meta-entry.ts --outDir node_modules/.ek-meta --emptyOutDir && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "og": "node scripts/og.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/geist-mono": "^5.3.0",
+    "@neslinesli93/qpdf-wasm": "^0.3.1",
+    "diff": "^9.0.0",
+    "dompurify": "^3.5.1",
+    "fflate": "^0.8.3",
+    "marked": "^18.4.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "5",
+    "vite": "^8.4.1"
+  }
+}

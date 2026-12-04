@@ -1,0 +1,34 @@
+.zlist { max-height: 420px; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); padding: 0 14px; }
+.zlist .table th { position: sticky; top: 0; background: var(--paper); }
+.zlist .table td { vertical-align: middle; }
+.zpath { overflow-wrap: anywhere; word-break: break-word; min-width: 0; }
+.zsize { font: 12px var(--mono); color: var(--ink-3); white-space: nowrap; }
+
+.ztree { max-height: 560px; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); padding: 6px; font-size: 14px; min-width: 0; }
+.zrow, .zfolder > summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 10px; padding: 4px 6px; border-radius: var(--r-sm); }
+.zfolder > summary { grid-template-columns: auto minmax(0, 1fr) auto; cursor: pointer; list-style: none; font-weight: 600; }
+.zfolder > summary::-webkit-details-marker { display: none; }
+.zfolder > summary .zname::before { content: '+ '; font-family: var(--mono); color: var(--ink-3); }
+.zfolder[open] > summary .zname::before { content: '− '; }
+.zrow:hover, .zfolder > summary:hover { background: var(--wash); }
+.zrow.on { background: var(--tint); }
+.zrow input, .zfolder > summary input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+.zname { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+button.zname:hover:not(:disabled) { color: var(--accent); }
+button.zname:disabled { color: var(--ink-3); cursor: default; }
+.zchildren { padding-left: 18px; border-left: 1px solid var(--line); margin-left: 13px; }
+
+.hash-file { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; display: grid; gap: 6px; }
+.hash-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+.hash-head b { font-weight: 600; flex: 1 1 200px; }
+.hash-file .table td, .hash-file .table th { vertical-align: middle; }
+.hash-algo { width: 90px; white-space: nowrap; }
+.hash-value { font: 13px var(--mono); overflow-wrap: anywhere; word-break: break-all; padding-right: 12px; }
+.hash-file .table td.hash-copy { width: 1%; text-align: right; padding-left: 8px; }
+.hash-hit td, .hash-hit th { background: var(--tint); }
+.hash-hit .hash-value { color: var(--ink); }
+.hash-result { font: 600 15px var(--mono); padding: 10px 14px; border-radius: var(--r-sm); border: 1.5px solid var(--ink); overflow-wrap: anywhere; }
+.hash-result.bad { border-color: var(--accent); color: var(--accent); background: var(--tint); }
+
+.inspect-type { display: grid; gap: 4px; }
+.hexview { white-space: pre; overflow-wrap: normal; font-size: 12.5px; }

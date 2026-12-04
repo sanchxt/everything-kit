@@ -1,0 +1,13 @@
+import type { AudienceId } from './registry/types';
+
+export const site = {
+  name: 'Everything Kit',
+  short: 'everything',
+  tagline: 'Free tools that run in your browser',
+  description:
+    'Free, open-source tools for PDFs, images, text, code and everyday maths. No sign-up, no uploads: your files never leave your device.',
+  url: (import.meta.env.VITE_SITE_URL as string | undefined) ?? '',
+  repoUrl: '',
+  xHandle: '',
+  defaultAudience: ((import.meta.env.VITE_AUDIENCE as string | undefined) ?? 'everyone') as AudienceId,
+};
