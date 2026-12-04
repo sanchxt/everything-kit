@@ -20,7 +20,7 @@ export default function BatchImageProcessor() {
   const [files, setFiles] = useState<File[]>([]);
   const [maxW, setMaxW] = useState('');
   const [maxH, setMaxH] = useState('');
-  const [type, setType] = useState('image/jpeg');
+  const [type, setType] = useState('keep');
   const [quality, setQuality] = useState(82);
   const [background, setBackground] = useState('#ffffff');
   const [pattern, setPattern] = useState('{name}');
