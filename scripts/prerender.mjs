@@ -8,7 +8,8 @@ const metaDir = join(root, 'node_modules', '.ek-meta');
 const { tools, categories, audiences, site } = await import(pathToFileURL(join(metaDir, 'meta-entry.js')).href);
 
 const base = (process.env.VITE_SITE_URL || site.url || '').replace(/\/$/, '');
-const template = readFileSync(join(dist, 'index.html'), 'utf8');
+const raw = readFileSync(join(dist, 'index.html'), 'utf8');
+const template = base ? raw.replace(/content="\/og\.png"/g, `content="${base}/og.png"`) : raw;
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function page(path, title, description) {
